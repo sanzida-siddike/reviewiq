@@ -1,0 +1,7 @@
+streamlit
+groq
+pandas
+plotly
+openpyxl
+fpdf2
+uharfbuzz
